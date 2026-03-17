@@ -79,11 +79,10 @@ for texture in textures:
     atlas_data['texture_data'][atlas_name_str]['textures'] = texture.atlas_path.as_posix()
 
 # Confirmation
-print(f'Processed {len(textures)} textures. Press enter to apply changes')
-input()
+input(f'Processed {len(textures)} textures. Press enter to apply changes')
 
 # Write to file
 with open(atlas_file, 'w') as f:
     json.dump(atlas_data, f, indent=4)
 
-print('Completed.')
+print('Completed. Program successfully finished')
